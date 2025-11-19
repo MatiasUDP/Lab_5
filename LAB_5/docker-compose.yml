@@ -1,0 +1,37 @@
+version: "3.8"
+services:
+
+  ubt16:
+    build: ./ubuntu_16.10
+    container_name: C1
+    tty: true
+
+  ubt18:
+    build: ./ubuntu_18.10
+    container_name: C2
+    tty: true
+
+  ubt20:
+    build: ./ubuntu_20.10
+    container_name: C3
+    tty: true
+
+  ubt20.10:
+    build: ./ubuntu_20.10_2
+    container_name: C3_2.0
+    tty: true
+
+
+  #ubt22:
+    #build: ./ubuntu_22.10
+    #container_name: C4
+    #ports:
+      #- "2222:22"
+    #tty: true
+
+  ubt22.10:
+    build: ./ubuntu_22.10_2
+    container_name: C4_2.0
+    ports:
+      - "2222:22"
+    tty: true
